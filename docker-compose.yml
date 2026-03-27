@@ -1,0 +1,17 @@
+services:
+  cosmo-ocr:
+    build: .
+    container_name: cosmo-ocr-service
+    ports:
+      - "8005:8000"  # Usamos el 8005 para no chocar con otros servicios
+    volumes:
+      - .:/app
+    env_file:
+      - .env
+    environment:
+      - ENV=development
+    # Limitamos recursos para que no "ahogue" tu laptop
+    deploy:
+      resources:
+        limits:
+          memory: 2G  # Los modelos de IA (EasyOCR/PyTorch) requieren más RAM en su carga inicial.
