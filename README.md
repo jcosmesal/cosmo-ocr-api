@@ -1,5 +1,5 @@
 # Cosmo-OCR-Engine
-
+# ----------------
 Microservicio de visión artificial especializado en la extracción de datos estructurados de facturas y boletas peruanas (SUNAT). Diseñado para alimentar sistemas ERP con **Costo Cero** (sin APIs de pago) utilizando OCR local y pre-procesamiento de imagen avanzado.
 
 ## Tecnologías
