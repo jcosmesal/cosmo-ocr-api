@@ -2,7 +2,7 @@
 
 Microservicio de visión artificial especializado en la extracción de datos estructurados de facturas y boletas peruanas (SUNAT). Diseñado para alimentar sistemas ERP con **Costo Cero** (sin APIs de pago) utilizando OCR local y pre-procesamiento de imagen avanzado.
 
-## 🛠️ Tecnologías
+## Tecnologías
 - **Framework**: FastAPI (Python 3.11+)
 - **Imagen**: OpenCV (Pre-procesamiento)
 - **OCR**: Pytesseract (Tesseract OCR)
@@ -84,3 +84,5 @@ Puedes probar todos los endpoints y ver los esquemas de respuesta directamente e
 - **Montos**: Extrae Subtotal, IGV y Total mediante patrones numéricos peruanos (S/., etc.).
 - **Items**: Intenta extraer la tabla de productos basándose en estructura de columnas (Experimental).
 - **PDF**: Convierte automáticamente la primera página del PDF a imagen de alta resolución (300 DPI) para procesarla.
+
+Jcosme
